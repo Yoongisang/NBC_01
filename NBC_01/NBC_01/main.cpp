@@ -1,8 +1,8 @@
 ﻿#include <iostream>
-#include <Windows.h>
 
 using namespace std;
 
+#pragma region 함수 모음
 void setPotion(int count, int* p_HPPotion, int* p_MPPotion)
 {
 	// 포션 지급
@@ -16,9 +16,11 @@ void supplyPotion(int* p_HPPotion, int* p_MPPotion)
 	*p_HPPotion += 1;
 	*p_MPPotion += 1;
 }
+#pragma endregion 
 
 int main()
 {
+#pragma region 변수 선언
 	// 0 == HP, 1 == MP, 2 == 공격력, 3 == 방어력, 4 == 힘 들을 0 으로 초기화
 	int status[5] = {};
 	// 레벨 과 레벨업 포인트
@@ -35,9 +37,12 @@ int main()
 	bool str = false;
 	// HP포션 MP 포션 최초 지급 체크
 	bool Potion = false;
+#pragma endregion
 	// 게임 루프 진입
 	while (true)
 	{
+
+#pragma region 초기입력
 		// HPMP 입력
 		if (HPMPPassed == false)
 		{
@@ -102,11 +107,10 @@ int main()
 			Potion = true;
 
 			cout << "* 포션이 지급되었습니다. (HP, MP 포션 각 5개)" << '\n';
-			// 화면 정리
-			Sleep(1000);
-			system("cls");
 		}
+#pragma endregion
 
+#pragma region 시스템 화면
 		// 시스템 화면
 		cout << "=============================================" << '\n';
 		cout << "<스탯 관리 시스템>" << '\n';
@@ -118,7 +122,9 @@ int main()
 		cout << "6. Level UP" << '\n';
 		cout << "7. STR UP" << '\n';
 		cout << "0. 나가기" << '\n';
-	
+#pragma endregion	
+
+#pragma region 입력 로직 
 		// 시스템 입력 정수 한번만 선언 되면 되기 때문에 while문의 밖에
 		int cmd;
 
@@ -201,7 +207,7 @@ int main()
 		}
 		
 	}
-
+#pragma endregion
 
 	return 0;
 }
