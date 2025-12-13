@@ -153,7 +153,7 @@ int main()
 				break;
 			case 2:
 				// MP 포션 사용
-				if (HPPotion > 0)
+				if (MPPotion > 0)
 				{
 					status[1] += 20;
 					MPPotion--;
