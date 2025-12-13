@@ -125,6 +125,7 @@ int main()
 #pragma endregion	
 
 #pragma region 입력 로직 
+
 		// 시스템 입력 정수 한번만 선언 되면 되기 때문에 while문의 밖에
 		int cmd;
 
